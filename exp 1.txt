@@ -1,0 +1,73 @@
+exp 1
+$ git config --system user.name "Akashk-2025"
+$ git config --system user.email "akashknayak22@gmail.com"
+$ git config --global user.name "Akashk-2025"
+$ git config --global user.email "akashknayak22@gmail.com"
+$ mkdir gitakash
+$ cd gitakash
+$ git init
+$ nano 1.txt
+$ git add 1.txt
+$ git commit -m "file 1"
+$ git log
+exp 2 
+$ git checkout main
+$ git checkout -b feature-branch
+$ nano 2.txt
+$ git add 2.txt
+$ git commit -m "file 2"
+$ git log
+$ git checkout main
+$ git merge feature-branch
+$ git log
+exp 3
+$ nano 3.txt
+$ git add 3.txt
+$ git stash save "file 3 stashed"
+$ git checkout feature-branch
+$ git stash apply
+$ git commit -m "file 3"
+$ git log
+exp 4
+
+exp 5
+$ git remote set-url origin 
+$ git checkout master
+$ git fetch origin
+$ git rebase origin/main
+$ git push origin master
+exp 6
+$ git checkout -b main
+$ git merge master -m "hi master"
+exp 7
+$ git tag v1.0
+$ git push origin --tag
+exp 9
+$ git log --oneline
+$ git show b51800f
+$ git log -n 1 b51800f
+exp 10
+$ git log --author="JohnDoe" --since="2023-01-01" --until="2023-12-31"
+exp 11
+$ git log -n 5
+exp 12
+$ git revert 200ed0e70c59c2ab9e7c980057ed48da31b296a5
+exp 8
+$ git cherry-pick b51800f
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
